@@ -1,0 +1,141 @@
+Job started at: 2025-08-11 15:27:36
+Job ID: 135341
+Job Name: my_job
+Logs are being saved to: /gpfs/home/E23301254/shcast/demologs/135341
+Multi-Frame VAE Reconstruction Visualization (No Temporal Compression)
+============================================================
+Model path: /gpfs/home/E23301254/shcast/vae_models4/last.ckpt
+Data file: /gpfs/home/E23301254/shcast/data/shanghai65.h5
+Output directory: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4
+Number of samples: 5
+Analysis: 4-frame and 20-frame reconstruction from 24-frame samples
+Note: Time frames preserved during encoding/decoding (only spatial compression)
+Loading improved model (no temporal compression) from: /gpfs/home/E23301254/shcast/vae_models4/last.ckpt
+Improved model (no temporal compression) loaded successfully on cuda
+Loading 5 samples from /gpfs/home/E23301254/shcast/data/shanghai65.h5
+Data shape in H5 file: (2060, 24, 128, 128)
+Sample 1461 loaded with shape: torch.Size([1, 1, 24, 128, 128])
+Sample 40 loaded with shape: torch.Size([1, 1, 24, 128, 128])
+Sample 1155 loaded with shape: torch.Size([1, 1, 24, 128, 128])
+Sample 227 loaded with shape: torch.Size([1, 1, 24, 128, 128])
+Sample 1681 loaded with shape: torch.Size([1, 1, 24, 128, 128])
+Loaded 5 samples successfully
+
+Processing sample 1/5 (index: 1461)
+Split results: 4-frame torch.Size([1, 1, 4, 128, 128]), 20-frame torch.Size([1, 1, 20, 128, 128])
+4-frame shape: torch.Size([1, 1, 4, 128, 128])
+20-frame shape: torch.Size([1, 1, 20, 128, 128])
+4-frame encoded shape: torch.Size([1, 32, 4, 32, 32]) (time preserved: 4 → 4)
+20-frame encoded shape: torch.Size([1, 32, 20, 32, 32]) (time preserved: 20 → 20)
+4-frame reconstruction metrics:
+  MSE: 0.9664
+  MAE: 0.3461
+  PSNR: 36.4066
+  SSIM: 0.9949
+20-frame reconstruction metrics:
+  MSE: 0.9081
+  MAE: 0.3276
+  PSNR: 36.6768
+  SSIM: 0.9955
+Multi-frame visualization saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_1461/multi_frame_reconstruction.png
+Temporal comparison saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_1461/temporal_comparison.png
+
+Processing sample 2/5 (index: 40)
+Split results: 4-frame torch.Size([1, 1, 4, 128, 128]), 20-frame torch.Size([1, 1, 20, 128, 128])
+4-frame shape: torch.Size([1, 1, 4, 128, 128])
+20-frame shape: torch.Size([1, 1, 20, 128, 128])
+4-frame encoded shape: torch.Size([1, 32, 4, 32, 32]) (time preserved: 4 → 4)
+20-frame encoded shape: torch.Size([1, 32, 20, 32, 32]) (time preserved: 20 → 20)
+4-frame reconstruction metrics:
+  MSE: 1.0376
+  MAE: 0.2270
+  PSNR: 36.0981
+  SSIM: 0.9651
+20-frame reconstruction metrics:
+  MSE: 1.1034
+  MAE: 0.2490
+  PSNR: 35.8311
+  SSIM: 0.9677
+Multi-frame visualization saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_40/multi_frame_reconstruction.png
+Temporal comparison saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_40/temporal_comparison.png
+
+Processing sample 3/5 (index: 1155)
+Split results: 4-frame torch.Size([1, 1, 4, 128, 128]), 20-frame torch.Size([1, 1, 20, 128, 128])
+4-frame shape: torch.Size([1, 1, 4, 128, 128])
+20-frame shape: torch.Size([1, 1, 20, 128, 128])
+4-frame encoded shape: torch.Size([1, 32, 4, 32, 32]) (time preserved: 4 → 4)
+20-frame encoded shape: torch.Size([1, 32, 20, 32, 32]) (time preserved: 20 → 20)
+4-frame reconstruction metrics:
+  MSE: 0.9225
+  MAE: 0.2206
+  PSNR: 36.6085
+  SSIM: 0.9809
+20-frame reconstruction metrics:
+  MSE: 0.9939
+  MAE: 0.2410
+  PSNR: 36.2847
+  SSIM: 0.9778
+Multi-frame visualization saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_1155/multi_frame_reconstruction.png
+Temporal comparison saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_1155/temporal_comparison.png
+
+Processing sample 4/5 (index: 227)
+Split results: 4-frame torch.Size([1, 1, 4, 128, 128]), 20-frame torch.Size([1, 1, 20, 128, 128])
+4-frame shape: torch.Size([1, 1, 4, 128, 128])
+20-frame shape: torch.Size([1, 1, 20, 128, 128])
+4-frame encoded shape: torch.Size([1, 32, 4, 32, 32]) (time preserved: 4 → 4)
+20-frame encoded shape: torch.Size([1, 32, 20, 32, 32]) (time preserved: 20 → 20)
+4-frame reconstruction metrics:
+  MSE: 1.0916
+  MAE: 0.2710
+  PSNR: 35.8777
+  SSIM: 0.9640
+20-frame reconstruction metrics:
+  MSE: 1.1049
+  MAE: 0.2863
+  PSNR: 35.8249
+  SSIM: 0.9686
+Multi-frame visualization saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_227/multi_frame_reconstruction.png
+Temporal comparison saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_227/temporal_comparison.png
+
+Processing sample 5/5 (index: 1681)
+Split results: 4-frame torch.Size([1, 1, 4, 128, 128]), 20-frame torch.Size([1, 1, 20, 128, 128])
+4-frame shape: torch.Size([1, 1, 4, 128, 128])
+20-frame shape: torch.Size([1, 1, 20, 128, 128])
+4-frame encoded shape: torch.Size([1, 32, 4, 32, 32]) (time preserved: 4 → 4)
+20-frame encoded shape: torch.Size([1, 32, 20, 32, 32]) (time preserved: 20 → 20)
+4-frame reconstruction metrics:
+  MSE: 1.0842
+  MAE: 0.2344
+  PSNR: 35.9072
+  SSIM: 0.9824
+20-frame reconstruction metrics:
+  MSE: 1.3303
+  MAE: 0.2861
+  PSNR: 35.0186
+  SSIM: 0.9845
+Multi-frame visualization saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_1681/multi_frame_reconstruction.png
+Temporal comparison saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/sample_1681/temporal_comparison.png
+Compression analysis saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4/compression_analysis.png
+Spatial compression ratio: 16:1 (128×128 → 32×32)
+4-Frame average total compression ratio: 0.50:1
+20-Frame average total compression ratio: 0.50:1
+Note: Total compression = Spatial compression only (no temporal compression)
+
+============================================================
+MULTI-FRAME RECONSTRUCTION STATISTICS (NO TEMPORAL COMPRESSION)
+============================================================
+
+4-FRAME STATISTICS:
+  MSE: Mean=1.0205, Std=0.0662, Min=0.9225, Max=1.0916
+  MAE: Mean=0.2598, Std=0.0465, Min=0.2206, Max=0.3461
+  PSNR: Mean=36.1796, Std=0.2855, Min=35.8777, Max=36.6085
+  SSIM: Mean=0.9775, Std=0.0116, Min=0.9640, Max=0.9949
+
+20-FRAME STATISTICS:
+  MSE: Mean=1.0881, Std=0.1417, Min=0.9081, Max=1.3303
+  MAE: Mean=0.2780, Std=0.0310, Min=0.2410, Max=0.3276
+  PSNR: Mean=35.9272, Std=0.5541, Min=35.0186, Max=36.6768
+  SSIM: Mean=0.9788, Std=0.0104, Min=0.9677, Max=0.9955
+
+All results saved to: /gpfs/home/E23301254/shcast/multi_frame_reconstruction_results4
+Job ended at: 2025-08-11 15:28:08

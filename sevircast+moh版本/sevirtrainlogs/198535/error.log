@@ -1,0 +1,147 @@
+/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_fabric/plugins/environments/slurm.py:166: PossibleUserWarning: The `srun` command is available on your system but is not used. HINT: If your intention is to run Lightning on SLURM, prepend your python command with `srun` like so: srun python scripts/train_genforecast.py ...
+  rank_zero_warn(
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/connectors/logger_connector/logger_connector.py:67: UserWarning: Starting from v1.9.0, `tensorboardX` has been removed as a dependency of the `pytorch_lightning` package, due to potential conflicts with other packages in the ML ecosystem. For this reason, `logger=True` will use `CSVLogger` as the default logger, unless the `tensorboard` or `tensorboardX` packages are found. Please `pip install lightning[extra]` or one of them to enable TensorBoard support by default
+  warning_cache.warn(
+You are using a CUDA device ('NVIDIA A800-SXM4-80GB') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory /gpfs/home/E23301254/sevircast/sevirmodels_6frame exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+
+  | Name            | Type                    | Params
+------------------------------------------------------------
+0 | model           | ST_DiT                  | 918 M 
+1 | autoencoder     | ImprovedAutoencoderKL3D | 3.0 M 
+2 | context_encoder | AFNONowcastNetCascade   | 10.7 M
+3 | model_ema       | LitEma                  | 0     
+------------------------------------------------------------
+929 M     Trainable params
+3.0 M     Non-trainable params
+932 M     Total params
+3,729.381 Total estimated model params size (MB)
+/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/torch/utils/data/dataloader.py:624: UserWarning: This DataLoader will create 4 worker processes in total. Our suggested max number of worker in current system is 1, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/call.py", line 38, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 650, in _fit_impl
+    self._run(model, ckpt_path=self.ckpt_path)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 1112, in _run
+    results = self._run_stage()
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 1191, in _run_stage
+    self._run_train()
+    ~~~~~~~~~~~~~~~^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 1214, in _run_train
+    self.fit_loop.run()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/loops/loop.py", line 199, in run
+    self.advance(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/loops/fit_loop.py", line 267, in advance
+    self._outputs = self.epoch_loop.run(self._data_fetcher)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/loops/loop.py", line 199, in run
+    self.advance(*args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/loops/epoch/training_epoch_loop.py", line 241, in advance
+    self.trainer._logger_connector.update_train_step_metrics()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/connectors/logger_connector/logger_connector.py", line 157, in update_train_step_metrics
+    self.log_metrics(self.metrics["log"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/connectors/logger_connector/logger_connector.py", line 108, in log_metrics
+    logger.log_metrics(metrics=scalar_metrics, step=step)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_utilities/core/rank_zero.py", line 41, in wrapped_fn
+    return fn(*args, **kwargs)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_fabric/loggers/csv_logs.py", line 135, in log_metrics
+    self.save()
+    ~~~~~~~~~^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_utilities/core/rank_zero.py", line 41, in wrapped_fn
+    return fn(*args, **kwargs)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_fabric/loggers/csv_logs.py", line 140, in save
+    self.experiment.save()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/loggers/csv_logs.py", line 62, in save
+    save_hparams_to_yaml(hparams_file, self.hparams)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/core/saving.py", line 401, in save_hparams_to_yaml
+    with fs.open(config_yaml, "w", encoding="utf-8") as fp:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fsspec/spec.py", line 1326, in open
+    self.open(
+    ~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<4 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ),
+    ^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fsspec/spec.py", line 1338, in open
+    f = self._open(
+        path,
+    ...<4 lines>...
+        **kwargs,
+    )
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fsspec/implementations/local.py", line 210, in _open
+    return LocalFileOpener(path, mode, fs=self, **kwargs)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fsspec/implementations/local.py", line 387, in __init__
+    self._open()
+    ~~~~~~~~~~^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fsspec/implementations/local.py", line 392, in _open
+    self.f = open(self.path, mode=self.mode)
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/home/E23301254/sevircast/lightning_logs/version_135/hparams.yaml'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/sevircast/scripts/train_genforecast.py", line 125, in <module>
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ~~~~~~~~~~~~~~~~~~~^
+        component,
+        ^^^^^^^^^^
+    ...<2 lines>...
+        treatment='class' if is_class else 'routine',
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        target=component.__name__)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+  File "/gpfs/home/E23301254/sevircast/scripts/train_genforecast.py", line 122, in main
+  File "/gpfs/home/E23301254/sevircast/scripts/train_genforecast.py", line 117, in train
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 608, in fit
+    call._call_and_handle_interrupt(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, self._fit_impl, model, train_dataloaders, val_dataloaders, datamodule, ckpt_path
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/call.py", line 62, in _call_and_handle_interrupt
+    logger.finalize("failed")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_utilities/core/rank_zero.py", line 41, in wrapped_fn
+    return fn(*args, **kwargs)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_fabric/loggers/csv_logs.py", line 148, in finalize
+    self.save()
+    ~~~~~~~~~^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_utilities/core/rank_zero.py", line 41, in wrapped_fn
+    return fn(*args, **kwargs)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_fabric/loggers/csv_logs.py", line 140, in save
+    self.experiment.save()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/loggers/csv_logs.py", line 62, in save
+    save_hparams_to_yaml(hparams_file, self.hparams)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/core/saving.py", line 388, in save_hparams_to_yaml
+    raise RuntimeError(f"Missing folder: {os.path.dirname(config_yaml)}.")
+RuntimeError: Missing folder: /gpfs/home/E23301254/sevircast/lightning_logs/version_135.
+date: 

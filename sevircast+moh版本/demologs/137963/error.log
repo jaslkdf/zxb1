@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/sevircast/scripts/vaekeshihua.py", line 8, in <module>
+    import seaborn as sns
+ModuleNotFoundError: No module named 'seaborn'
+date: invalid date ‘2025-08-29 11:01:47 - 2025-08-29 11:01:43’

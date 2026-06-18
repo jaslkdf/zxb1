@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/shcast/scripts/f3.py", line 9, in <module>
+    from sklearn.metrics import mean_squared_error, mean_absolute_error
+ModuleNotFoundError: No module named 'sklearn'
+date: invalid date ‘2025-08-05 14:56:02 - 2025-08-05 14:55:59’

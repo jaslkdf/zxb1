@@ -1,0 +1,91 @@
+Job started at: 2025-08-05 14:57:24
+Job ID: 134194
+Job Name: my_job
+Logs are being saved to: /gpfs/home/E23301254/shcast/demologs/134194
+Loaded past data shape: (4, 128, 128)
+Loaded future true data shape: (20, 128, 128)
+模型初始化完成，参数量: 699.19M
+轻量化 ST_DiT配置: 输入=32x32x5
+轻量化模式=开启
+梯度检查点=开启
+参数量: 699.19M
+Prediction shape: (20, 128, 128)
+Saving historical frames...
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_past-00.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_past-01.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_past-02.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_past-03.png
+Saving predicted frames...
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-00.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-01.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-02.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-03.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-04.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-05.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-06.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-07.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-08.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-09.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-10.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-11.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-12.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-13.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-14.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-15.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-16.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-17.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-18.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_pred-19.png
+Performing comparison analysis...
+
+=== Forecast Evaluation Metrics ===
+RMSE: 9.14 dBZ
+MAE: 3.67 dBZ
+Bias: -2.30 dBZ
+Correlation: 0.492
+Saving ground truth frames...
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-00.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-01.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-02.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-03.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-04.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-05.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-06.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-07.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-08.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-09.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-10.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-11.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-12.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-13.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-14.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-15.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-16.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-17.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-18.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_true-19.png
+Saving comparison frames...
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-00.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-01.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-02.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-03.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-04.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-05.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-06.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-07.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-08.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-09.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-10.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-11.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-12.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-13.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-14.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-15.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-16.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-17.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-18.png
+Saved: /gpfs/home/E23301254/shcast/figures/demo/R_comparison-19.png
+Saved metrics plot: /gpfs/home/E23301254/shcast/figures/demo/metrics_summary.png
+Saved metrics to: /gpfs/home/E23301254/shcast/figures/demo/evaluation_metrics.txt
+(array([[[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]],         [[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]],         [[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]],         [[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]]], shape=(4, 128, 128)), array([[[0.        , 1.1042244 , 0.        , ..., 0.3637156 ,          0.6151365 , 1.6377566 ],         [0.5415441 , 0.        , 0.        , ..., 0.        ,          0.59779894, 0.6784174 ],         [0.7373165 , 0.        , 0.        , ..., 0.        ,          0.50805855, 0.371871  ],         ...,         [0.        , 0.        , 0.        , ..., 0.        ,          0.        , 0.4409285 ],         [0.701514  , 0.        , 0.32990843, ..., 0.        ,          0.56578755, 0.83419335],         [0.7445827 , 0.69285107, 0.        , ..., 0.38707182,          1.0620236 , 1.969881  ]],         [[0.        , 0.5801748 , 0.        , ..., 0.5332279 ,          0.        , 0.9768471 ],         [0.62962246, 0.        , 0.        , ..., 0.        ,          0.        , 0.74151427],         [0.8212745 , 0.        , 0.        , ..., 0.        ,          0.        , 0.83173704],         ...,         [0.7028642 , 0.        , 0.        , ..., 0.        ,          0.        , 0.8093998 ],         [0.90730536, 0.        , 0.44289082, ..., 0.        ,          0.8804777 , 0.99431443],         [0.49896747, 0.689     , 0.        , ..., 0.60138655,          0.8934779 , 1.3836682 ]],         [[0.        , 0.        , 0.        , ..., 0.        ,          0.        , 0.57457834],         [0.        , 0.        , 0.        , ..., 0.        ,          0.        , 0.76514363],         [0.5941397 , 0.        , 0.        , ..., 0.        ,          0.        , 0.7538481 ],         ...,         [0.39407462, 0.        , 0.        , ..., 0.        ,          0.        , 0.8539988 ],         [0.7413883 , 0.        , 0.        , ..., 0.        ,          0.71729016, 0.9501454 ],         [0.        , 0.4099825 , 0.        , ..., 0.46944723,          0.6051136 , 0.57960916]],         ...,         [[0.        , 0.        , 0.        , ..., 0.32840133,          0.        , 0.592373  ],         [0.34758106, 0.        , 0.        , ..., 0.        ,          0.        , 0.7513666 ],         [0.6592338 , 0.        , 0.        , ..., 0.        ,          0.        , 0.71467507],         ...,         [0.        , 0.        , 0.        , ..., 0.        ,          0.        , 0.8927399 ],         [0.6369566 , 0.        , 0.        , ..., 0.        ,          0.7114148 , 1.0298688 ],         [0.        , 0.3898807 , 0.        , ..., 0.5111928 ,          0.67480457, 0.5629302 ]],         [[0.        , 0.511989  , 0.        , ..., 0.3852296 ,          0.        , 1.0411121 ],         [0.43653116, 0.        , 0.        , ..., 0.        ,          0.        , 0.71059734],         [0.76908576, 0.        , 0.        , ..., 0.        ,          0.        , 0.7943578 ],         ...,         [0.3694728 , 0.        , 0.        , ..., 0.        ,          0.        , 0.88158   ],         [0.75702894, 0.        , 0.33719212, ..., 0.        ,          0.76063395, 1.0746675 ],         [0.40750682, 0.54436076, 0.        , ..., 0.6150803 ,          0.81278396, 1.4069722 ]],         [[0.86647403, 0.86773515, 0.        , ..., 0.        ,          0.        , 1.6519868 ],         [0.        , 0.        , 0.        , ..., 0.        ,          0.        , 0.675192  ],         [0.6474927 , 0.        , 0.        , ..., 0.        ,          0.        , 0.6035465 ],         ...,         [0.        , 0.        , 0.        , ..., 0.        ,          0.        , 0.5606173 ],         [0.447385  , 0.        , 0.        , ..., 0.        ,          0.69503814, 0.82845163],         [0.87156105, 0.63788444, 0.        , ..., 0.43219   ,          0.84694374, 1.8479373 ]]], shape=(20, 128, 128), dtype=float32), array([[[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]],         [[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]],         [[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]],         ...,         [[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]],         [[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]],         [[0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         ...,         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.],         [0., 0., 0., ..., 0., 0., 0.]]], shape=(20, 128, 128)), {'rmse': np.float64(9.136919865537712), 'mae': 3.6656893922378098, 'bias': np.float64(-2.301022451147791), 'correlation': np.float64(0.49224758202539176), 'rmse_by_time': [np.float64(7.732804341213215), np.float64(7.897026317450929), np.float64(8.279185071691117), np.float64(8.782322255408246), np.float64(8.872531122371882), np.float64(9.06594843050651), np.float64(9.201333515037462), np.float64(9.36698135583985), np.float64(9.478854371273188), np.float64(9.460674772410782), np.float64(9.452453264639637), np.float64(9.27507527963266), np.float64(9.128895808312736), np.float64(9.166261529503746), np.float64(9.108245403764878), np.float64(9.218566486510634), np.float64(9.392730226001072), np.float64(9.584086921798475), np.float64(9.79468726081738), np.float64(10.122868807220721)], 'mae_by_time': [3.0116381774094796, 3.103939338167608, 3.2747873510664554, 3.50660996942622, 3.5171110816559565, 3.6099860987015906, 3.677476240422609, 3.7657114829110947, 3.803046808819179, 3.7604187845901795, 3.7697839286005297, 3.6749968527865167, 3.6477762864238574, 3.693912867471761, 3.669300743364182, 3.7403026836555173, 3.8349121854788275, 3.930791734636431, 4.060245557404485, 4.261039671763701], 'correlation_by_time': [np.float64(0.6745659085493243), np.float64(0.6676113090902277), np.float64(0.6387767058576113), np.float64(0.5910807622564407), np.float64(0.5749803022933075), np.float64(0.5579276194210085), np.float64(0.5322502385398272), np.float64(0.5039386518395778), np.float64(0.4899133421419457), np.float64(0.49246684322798256), np.float64(0.48983362585896817), np.float64(0.4925671514602659), np.float64(0.49107775127005454), np.float64(0.47444448262852623), np.float64(0.45554665017450124), np.float64(0.4075125941310923), np.float64(0.3719335495907377), np.float64(0.3238793540435283), np.float64(0.2984715915582743), np.float64(0.2570478761970671)]})
+Job ended at: 2025-08-05 14:58:30

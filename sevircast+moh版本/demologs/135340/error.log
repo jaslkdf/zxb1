@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/shcast/scripts/keshihua4.py", line 8, in <module>
+    import seaborn as sns
+ModuleNotFoundError: No module named 'seaborn'
+date: invalid date ‘2025-08-11 15:25:21 - 2025-08-11 15:25:17’

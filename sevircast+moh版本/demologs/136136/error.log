@@ -1,0 +1,42 @@
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/shcast/scripts/vaekeshihua.py", line 566, in <module>
+    Fire(main)
+    ~~~~^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/shcast/lib/python3.13/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+  File "/gpfs/home/E23301254/anaconda3/envs/shcast/lib/python3.13/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ~~~~~~~~~~~~~~~~~~~^
+        component,
+        ^^^^^^^^^^
+    ...<2 lines>...
+        treatment='class' if is_class else 'routine',
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        target=component.__name__)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/shcast/lib/python3.13/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+  File "/gpfs/home/E23301254/shcast/scripts/vaekeshihua.py", line 555, in main
+    run_12frame_reconstruction_analysis(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model_path=model_path,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        sample_indices=sample_indices
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/gpfs/home/E23301254/shcast/scripts/vaekeshihua.py", line 428, in run_12frame_reconstruction_analysis
+    samples_12 = load_24frame_and_split_to_12(h5_file, data_key, num_samples, sample_indices)
+  File "/gpfs/home/E23301254/shcast/scripts/vaekeshihua.py", line 148, in load_24frame_and_split_to_12
+    with h5py.File(h5_file, 'r') as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/shcast/lib/python3.13/site-packages/h5py/_hl/files.py", line 564, in __init__
+    fid = make_fid(name, mode, userblock_size, fapl, fcpl, swmr=swmr)
+  File "/gpfs/home/E23301254/anaconda3/envs/shcast/lib/python3.13/site-packages/h5py/_hl/files.py", line 238, in make_fid
+    fid = h5f.open(name, flags, fapl=fapl)
+  File "h5py/_objects.pyx", line 56, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 57, in h5py._objects.with_phil.wrapper
+  File "h5py/h5f.pyx", line 102, in h5py.h5f.open
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/gpfs/home/E23301254/vil/sevir.h5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
+date: invalid date ‘2025-08-19 13:58:00 - 2025-08-19 13:57:53’

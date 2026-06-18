@@ -1,0 +1,63 @@
+=== 6-Frame Forecast Evaluation Report ===
+Evaluation Date: Thu Oct 16 16:47:02 CST 2025
+Number of samples: 100
+Data range: [0, 255] VIL Intensity
+Thresholds: (16, 74, 133, 160, 181, 219)
+Model weights: /gpfs/home/E23301254/sevircast/sevirmodels_6frame/epoch.pt
+Autoencoder weights: /gpfs/home/E23301254/sevircast/sevir_vae_models_6frame/vae_6frame_final.pt
+Diffusion iterations: 50
+
+=== SEVIR Standard Results ===
+Average across all thresholds:
+  CSI: 0.516777
+  BIAS: 1.615966
+  SUCR: 0.725765
+  POD: 0.637409
+
+Per-threshold results:
+  Threshold 16:
+    CSI: 0.671042
+    BIAS: 2.528119
+    SUCR: 0.765937
+    POD: 0.844146
+  Threshold 74:
+    CSI: 0.577282
+    BIAS: 1.857543
+    SUCR: 0.753420
+    POD: 0.711757
+  Threshold 133:
+    CSI: 0.390450
+    BIAS: 1.287799
+    SUCR: 0.637802
+    POD: 0.501690
+  Threshold 160:
+    CSI: 0.407529
+    BIAS: 1.206128
+    SUCR: 0.669881
+    POD: 0.509941
+  Threshold 181:
+    CSI: 0.487774
+    BIAS: 1.379174
+    SUCR: 0.730615
+    POD: 0.594735
+  Threshold 219:
+    CSI: 0.566585
+    BIAS: 1.437035
+    SUCR: 0.796932
+    POD: 0.662187
+
+=== SEVIR Pool-4 Results ===
+  CSI-POOL4: 0.509854
+  BIAS-POOL4: 1.445980
+  SUCR-POOL4: 0.733856
+  POD-POOL4: 0.614001
+
+=== SEVIR Pool-16 Results ===
+  CSI-POOL16: 0.563904
+  BIAS-POOL16: 1.494443
+  SUCR-POOL16: 0.768553
+  POD-POOL16: 0.656280
+
+=== Additional Metrics ===
+CRPS: 13.542179
+FVD: nan

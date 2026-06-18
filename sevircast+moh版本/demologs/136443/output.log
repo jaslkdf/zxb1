@@ -1,0 +1,150 @@
+Job started at: 2025-08-21 13:01:13
+Job ID: 136443
+Job Name: my_job
+Logs are being saved to: /gpfs/home/E23301254/shcast/demologs/136443
+12-Frame VAE Self-Reconstruction Visualization (No Temporal Compression)
+============================================================
+Model path: /gpfs/home/E23301254/shcast/sevir_vae_models/last.ckpt
+Data file: /gpfs/home/E23301254/vil/sevir/sevir.h5
+Output directory: /gpfs/home/E23301254/shcast/12frame_reconstruction_results
+Number of 24-frame sequences: 5
+Number of 12-frame samples to analyze: 10
+Analysis: 12-frame self-reconstruction from 24-frame sequences
+Note: Each 24-frame sequence split into two 12-frame samples
+Note: Time frames preserved during encoding/decoding (only spatial compression)
+Loading improved 12-frame model (no temporal compression) from: /gpfs/home/E23301254/shcast/sevir_vae_models/last.ckpt
+Improved 12-frame model (no temporal compression) loaded successfully on cuda
+Loading 5 24-frame samples from /gpfs/home/E23301254/vil/sevir/sevir.h5 and splitting to 12-frame samples
+Data shape in H5 file: (20393, 24, 128, 128)
+Sample 19758 split into two 12-frame samples: torch.Size([1, 1, 12, 128, 128])
+Sample 9663 split into two 12-frame samples: torch.Size([1, 1, 12, 128, 128])
+Sample 2195 split into two 12-frame samples: torch.Size([1, 1, 12, 128, 128])
+Sample 8347 split into two 12-frame samples: torch.Size([1, 1, 12, 128, 128])
+Sample 19159 split into two 12-frame samples: torch.Size([1, 1, 12, 128, 128])
+Loaded 10 12-frame samples from 5 24-frame sequences
+
+Processing sample 1/10: Sample 19758 - First 12 frames (0:12)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 1.2958
+  MAE: 0.8049
+  PSNR: 35.1327
+  SSIM: 0.9977
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_19758_split_0/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_19758_split_0/temporal_profile.png
+
+Processing sample 2/10: Sample 19758 - Second 12 frames (12:24)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 1.1814
+  MAE: 0.7457
+  PSNR: 35.5344
+  SSIM: 0.9991
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_19758_split_1/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_19758_split_1/temporal_profile.png
+
+Processing sample 3/10: Sample 9663 - First 12 frames (0:12)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 0.9742
+  MAE: 0.6898
+  PSNR: 36.3716
+  SSIM: 0.5322
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_9663_split_0/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_9663_split_0/temporal_profile.png
+
+Processing sample 4/10: Sample 9663 - Second 12 frames (12:24)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 0.8315
+  MAE: 0.6427
+  PSNR: 37.0596
+  SSIM: 0.5660
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_9663_split_1/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_9663_split_1/temporal_profile.png
+
+Processing sample 5/10: Sample 2195 - First 12 frames (0:12)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 1.4791
+  MAE: 1.0223
+  PSNR: 34.5583
+  SSIM: 0.0756
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_2195_split_0/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_2195_split_0/temporal_profile.png
+
+Processing sample 6/10: Sample 2195 - Second 12 frames (12:24)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 1.1264
+  MAE: 0.8466
+  PSNR: 35.7412
+  SSIM: 0.1091
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_2195_split_1/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_2195_split_1/temporal_profile.png
+
+Processing sample 7/10: Sample 8347 - First 12 frames (0:12)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 0.8378
+  MAE: 0.6251
+  PSNR: 37.0268
+  SSIM: 0.5885
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_8347_split_0/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_8347_split_0/temporal_profile.png
+
+Processing sample 8/10: Sample 8347 - Second 12 frames (12:24)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 0.9541
+  MAE: 0.6663
+  PSNR: 36.4623
+  SSIM: 0.7397
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_8347_split_1/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_8347_split_1/temporal_profile.png
+
+Processing sample 9/10: Sample 19159 - First 12 frames (0:12)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 1.3166
+  MAE: 0.7340
+  PSNR: 35.0637
+  SSIM: 0.9780
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_19159_split_0/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_19159_split_0/temporal_profile.png
+
+Processing sample 10/10: Sample 19159 - Second 12 frames (12:24)
+12-frame shape: torch.Size([1, 1, 12, 128, 128])
+Encoded shape: torch.Size([1, 32, 12, 32, 32]) (time preserved: 12 → 12)
+Reconstruction metrics:
+  MSE: 1.2993
+  MAE: 0.7716
+  PSNR: 35.1212
+  SSIM: 0.9949
+12-frame reconstruction visualization saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_19159_split_1/12frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/sample_19159_split_1/temporal_profile.png
+Compression analysis saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results/compression_analysis.png
+Spatial compression ratio: 16:1 (128×128 → 32×32)
+Temporal compression ratio: 1:1 (12 → 12, no temporal compression)
+12-Frame average total compression ratio: 0.50:1
+Note: Total compression = Spatial compression only (temporal dimension preserved)
+
+============================================================
+12-FRAME SELF-RECONSTRUCTION STATISTICS (NO TEMPORAL COMPRESSION)
+============================================================
+MSE: Mean=1.1296, Std=0.2110, Min=0.8315, Max=1.4791
+MAE: Mean=0.7549, Std=0.1117, Min=0.6251, Max=1.0223
+PSNR: Mean=35.8072, Std=0.8319, Min=34.5583, Max=37.0596
+SSIM: Mean=0.6581, Std=0.3352, Min=0.0756, Max=0.9991
+
+All results saved to: /gpfs/home/E23301254/shcast/12frame_reconstruction_results
+Job ended at: 2025-08-21 13:01:59

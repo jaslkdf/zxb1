@@ -1,0 +1,8 @@
+kl_weight: 0.005
+encoded_channels: 32
+hidden_width: 32
+learning_rate: 5.0e-05
+frame_loss_weights:
+  4: 1.2
+  20: 1.0
+  24: 0.8

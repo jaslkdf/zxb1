@@ -1,0 +1,92 @@
+/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/torch/utils/data/dataloader.py:624: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 1, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_fabric/connector.py:571: `precision=bf16` is supported for historical reasons but its usage is discouraged. Please set your precision to bf16-mixed instead!
+/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/lightning_fabric/plugins/environments/slurm.py:204: The `srun` command is available on your system but is not used. HINT: If your intention is to run Lightning on SLURM, prepend your python command with `srun` like so: srun python scripts/predauc4.py ...
+Using bfloat16 Automatic Mixed Precision (AMP)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/connectors/logger_connector/logger_connector.py:76: Starting from v1.9.0, `tensorboardX` has been removed as a dependency of the `pytorch_lightning` package, due to potential conflicts with other packages in the ML ecosystem. For this reason, `logger=True` will use `CSVLogger` as the default logger, unless the `tensorboard` or `tensorboardX` packages are found. Please `pip install lightning[extra]` or one of them to enable TensorBoard support by default
+You are using a CUDA device ('NVIDIA A800-SXM4-80GB') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/utilities/model_summary/model_summary.py:231: Precision bf16-mixed is not supported by the model summary.  Estimated model size in MB will not be accurate. Using 32 bits instead.
+
+  | Name         | Type                  | Params | Mode 
+---------------------------------------------------------------
+0 | encoder      | ImprovedConv3DEncoder | 1.5 M  | train
+1 | decoder      | ImprovedConv3DDecoder | 1.5 M  | train
+2 | to_moments   | Conv3d                | 2.1 K  | train
+3 | to_decoder   | Conv3d                | 1.1 K  | train
+  | other params | n/a                   | 1      | n/a  
+---------------------------------------------------------------
+3.0 M     Trainable params
+0         Non-trainable params
+3.0 M     Total params
+11.854    Total estimated model params size (MB)
+66        Modules in train mode
+0         Modules in eval mode
+Metric val_rec_loss improved. New best score: 0.005
+Metric val_rec_loss improved by 0.002 >= min_delta = 0.0. New best score: 0.003
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.003
+Metric val_rec_loss improved by 0.001 >= min_delta = 0.0. New best score: 0.002
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.002
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Metric val_rec_loss improved by 0.000 >= min_delta = 0.0. New best score: 0.001
+Monitored metric val_rec_loss did not improve in the last 20 records. Best score: 0.001. Signaling Trainer to stop.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/sevircast/scripts/predauc4.py", line 837, in <module>
+    Fire(main)
+    ~~~~^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 559, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ~~~~~~~~~~~~~~~~~~~^
+        component,
+        ^^^^^^^^^^
+        remaining_args,
+        ^^^^^^^^^^^^^^^
+        component_trace,
+        ^^^^^^^^^^^^^^^^
+        treatment='callable')
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: ImprovedAutoencoderKL3D.forward() missing 1 required positional argument: 'input'
+date: invalid date ‘2025-08-29 10:42:21 - 2025-08-28 10:54:23’

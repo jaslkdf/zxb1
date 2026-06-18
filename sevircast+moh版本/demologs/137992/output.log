@@ -1,0 +1,35 @@
+Job started at: 2025-08-29 14:22:58
+Job ID: 137992
+Job Name: my_job
+Logs are being saved to: /gpfs/home/E23301254/sevircast/demologs/137992
+6-Frame VAE Self-Reconstruction Visualization (No Temporal Compression)
+============================================================
+Model path: /gpfs/home/E23301254/sevircast/sevir_vae_models_6frame/last.ckpt
+Data file: /gpfs/home/E23301254/vil/sevir/sevir.h5
+Output directory: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results
+Number of 24-frame sequences: 5
+Number of 6-frame samples to analyze: 20
+Analysis: 6-frame self-reconstruction from 24-frame sequences
+Note: Each 24-frame sequence split into four 6-frame samples
+Note: Time frames preserved during encoding/decoding (only spatial compression)
+Loading improved 6-frame model (no temporal compression) from: /gpfs/home/E23301254/sevircast/sevir_vae_models_6frame/last.ckpt
+Improved 6-frame model (no temporal compression) loaded successfully on cuda
+Loading 5 24-frame samples from /gpfs/home/E23301254/vil/sevir/sevir.h5 and splitting to 6-frame samples
+Data shape in H5 file: (20393, 24, 128, 128)
+Sample 11075 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Sample 7781 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Sample 12696 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Sample 8377 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Sample 14680 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Loaded 20 6-frame samples from 5 24-frame sequences
+
+Processing sample 1/20: Sample 11075 - Frames 0:6
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 0.9802
+  MAE: 0.6707
+  PSNR: 36.3449
+  SSIM: 0.9544
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_11075_split_0/6frame_reconstruction.png
+Job ended at: 2025-08-29 14:23:15

@@ -1,0 +1,18 @@
+Job started at: 2025-08-19 13:57:53
+Job ID: 136136
+Job Name: my_job
+Logs are being saved to: /gpfs/home/E23301254/shcast/demologs/136136
+12-Frame VAE Self-Reconstruction Visualization (No Temporal Compression)
+============================================================
+Model path: /gpfs/home/E23301254/shcast/vae_models_12frame/last.ckpt
+Data file: /gpfs/home/E23301254/vil/sevir.h5
+Output directory: /gpfs/home/E23301254/shcast/12frame_reconstruction_results
+Number of 24-frame sequences: 5
+Number of 12-frame samples to analyze: 10
+Analysis: 12-frame self-reconstruction from 24-frame sequences
+Note: Each 24-frame sequence split into two 12-frame samples
+Note: Time frames preserved during encoding/decoding (only spatial compression)
+Loading improved 12-frame model (no temporal compression) from: /gpfs/home/E23301254/shcast/vae_models_12frame/last.ckpt
+Improved 12-frame model (no temporal compression) loaded successfully on cuda
+Loading 5 24-frame samples from /gpfs/home/E23301254/vil/sevir.h5 and splitting to 12-frame samples
+Job ended at: 2025-08-19 13:58:00

@@ -1,0 +1,260 @@
+Job started at: 2025-08-29 14:24:11
+Job ID: 137993
+Job Name: my_job
+Logs are being saved to: /gpfs/home/E23301254/sevircast/demologs/137993
+6-Frame VAE Self-Reconstruction Visualization (No Temporal Compression)
+============================================================
+Model path: /gpfs/home/E23301254/sevircast/sevir_vae_models_6frame/last.ckpt
+Data file: /gpfs/home/E23301254/vil/sevir/sevir.h5
+Output directory: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results
+Number of 24-frame sequences: 5
+Number of 6-frame samples to analyze: 20
+Analysis: 6-frame self-reconstruction from 24-frame sequences
+Note: Each 24-frame sequence split into four 6-frame samples
+Note: Time frames preserved during encoding/decoding (only spatial compression)
+Loading improved 6-frame model (no temporal compression) from: /gpfs/home/E23301254/sevircast/sevir_vae_models_6frame/last.ckpt
+Improved 6-frame model (no temporal compression) loaded successfully on cuda
+Loading 5 24-frame samples from /gpfs/home/E23301254/vil/sevir/sevir.h5 and splitting to 6-frame samples
+Data shape in H5 file: (20393, 24, 128, 128)
+Sample 19862 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Sample 20046 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Sample 14095 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Sample 1756 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Sample 12205 split into four 6-frame samples: torch.Size([1, 1, 6, 128, 128])
+Loaded 20 6-frame samples from 5 24-frame sequences
+
+Processing sample 1/20: Sample 19862 - Frames 0:6
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.1959
+  MAE: 0.7243
+  PSNR: 35.4814
+  SSIM: 0.9972
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_19862_split_0/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_19862_split_0/temporal_profile.png
+
+Processing sample 2/20: Sample 19862 - Frames 6:12
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.4088
+  MAE: 0.7720
+  PSNR: 34.7697
+  SSIM: 0.9974
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_19862_split_1/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_19862_split_1/temporal_profile.png
+
+Processing sample 3/20: Sample 19862 - Frames 12:18
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.5374
+  MAE: 0.8626
+  PSNR: 34.3903
+  SSIM: 0.9973
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_19862_split_2/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_19862_split_2/temporal_profile.png
+
+Processing sample 4/20: Sample 19862 - Frames 18:24
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.5313
+  MAE: 0.8685
+  PSNR: 34.4078
+  SSIM: 0.9974
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_19862_split_3/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_19862_split_3/temporal_profile.png
+
+Processing sample 5/20: Sample 20046 - Frames 0:6
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.4606
+  MAE: 0.7435
+  PSNR: 34.6129
+  SSIM: 0.9899
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_20046_split_0/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_20046_split_0/temporal_profile.png
+
+Processing sample 6/20: Sample 20046 - Frames 6:12
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.5280
+  MAE: 0.7899
+  PSNR: 34.4169
+  SSIM: 0.9942
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_20046_split_1/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_20046_split_1/temporal_profile.png
+
+Processing sample 7/20: Sample 20046 - Frames 12:18
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.3307
+  MAE: 0.7601
+  PSNR: 35.0174
+  SSIM: 0.9961
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_20046_split_2/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_20046_split_2/temporal_profile.png
+
+Processing sample 8/20: Sample 20046 - Frames 18:24
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.2278
+  MAE: 0.7099
+  PSNR: 35.3671
+  SSIM: 0.9963
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_20046_split_3/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_20046_split_3/temporal_profile.png
+
+Processing sample 9/20: Sample 14095 - Frames 0:6
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 0.5209
+  MAE: 0.5265
+  PSNR: 39.0908
+  SSIM: 0.3090
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_14095_split_0/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_14095_split_0/temporal_profile.png
+
+Processing sample 10/20: Sample 14095 - Frames 6:12
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 0.5709
+  MAE: 0.5604
+  PSNR: 38.6926
+  SSIM: 0.2263
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_14095_split_1/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_14095_split_1/temporal_profile.png
+
+Processing sample 11/20: Sample 14095 - Frames 12:18
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 0.4159
+  MAE: 0.4801
+  PSNR: 40.0684
+  SSIM: 0.1236
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_14095_split_2/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_14095_split_2/temporal_profile.png
+
+Processing sample 12/20: Sample 14095 - Frames 18:24
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 0.3177
+  MAE: 0.4194
+  PSNR: 41.2378
+  SSIM: 0.1504
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_14095_split_3/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_14095_split_3/temporal_profile.png
+
+Processing sample 13/20: Sample 1756 - Frames 0:6
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.4241
+  MAE: 0.8969
+  PSNR: 34.7229
+  SSIM: 0.9919
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_1756_split_0/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_1756_split_0/temporal_profile.png
+
+Processing sample 14/20: Sample 1756 - Frames 6:12
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.4859
+  MAE: 0.8999
+  PSNR: 34.5383
+  SSIM: 0.9922
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_1756_split_1/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_1756_split_1/temporal_profile.png
+
+Processing sample 15/20: Sample 1756 - Frames 12:18
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.3534
+  MAE: 0.8416
+  PSNR: 34.9440
+  SSIM: 0.9932
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_1756_split_2/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_1756_split_2/temporal_profile.png
+
+Processing sample 16/20: Sample 1756 - Frames 18:24
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.1788
+  MAE: 0.7384
+  PSNR: 35.5440
+  SSIM: 0.9935
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_1756_split_3/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_1756_split_3/temporal_profile.png
+
+Processing sample 17/20: Sample 12205 - Frames 0:6
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.3357
+  MAE: 0.7957
+  PSNR: 35.0013
+  SSIM: 0.9958
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_12205_split_0/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_12205_split_0/temporal_profile.png
+
+Processing sample 18/20: Sample 12205 - Frames 6:12
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.4814
+  MAE: 0.8702
+  PSNR: 34.5514
+  SSIM: 0.9954
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_12205_split_1/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_12205_split_1/temporal_profile.png
+
+Processing sample 19/20: Sample 12205 - Frames 12:18
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.7012
+  MAE: 0.9553
+  PSNR: 33.9506
+  SSIM: 0.9944
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_12205_split_2/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_12205_split_2/temporal_profile.png
+
+Processing sample 20/20: Sample 12205 - Frames 18:24
+6-frame shape: torch.Size([1, 1, 6, 128, 128])
+Encoded shape: torch.Size([1, 32, 6, 32, 32]) (time preserved: 6 → 6)
+Reconstruction metrics:
+  MSE: 1.7223
+  MAE: 0.9827
+  PSNR: 33.8973
+  SSIM: 0.9933
+6-frame reconstruction visualization saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_12205_split_3/6frame_reconstruction.png
+Temporal profile saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_12205_split_3/temporal_profile.png
+Compression analysis saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results/compression_analysis.png
+Spatial compression ratio: 16:1 (128×128 → 32×32)
+Temporal compression ratio: 1:1 (6 → 6, no temporal compression)
+6-Frame average total compression ratio: 0.50:1
+Note: Total compression = Spatial compression only (temporal dimension preserved)
+
+============================================================
+6-FRAME SELF-RECONSTRUCTION STATISTICS (NO TEMPORAL COMPRESSION)
+============================================================
+MSE: Mean=1.2364, Std=0.4160, Min=0.3177, Max=1.7223
+MAE: Mean=0.7599, Std=0.1521, Min=0.4194, Max=0.9827
+PSNR: Mean=35.7351, Std=2.1083, Min=33.8973, Max=41.2378
+SSIM: Mean=0.8362, Std=0.3186, Min=0.1236, Max=0.9974
+
+All results saved to: /gpfs/home/E23301254/sevircast/6frame_reconstruction_results
+Job ended at: 2025-08-29 14:25:20

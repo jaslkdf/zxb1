@@ -1,0 +1,74 @@
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/sevircast/scripts/train_genforecast.py", line 125, in <module>
+    Fire(main)
+    ~~~~^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ~~~~~~~~~~~~~~~~~~~^
+        component,
+        ^^^^^^^^^^
+    ...<2 lines>...
+        treatment='class' if is_class else 'routine',
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        target=component.__name__)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+  File "/gpfs/home/E23301254/sevircast/scripts/train_genforecast.py", line 122, in main
+    train(**config)
+    ~~~~~^^^^^^^^^^
+  File "/gpfs/home/E23301254/sevircast/scripts/train_genforecast.py", line 101, in train
+    (model, trainer) = setup_model(
+                       ~~~~~~~~~~~^
+        num_timesteps=future_timesteps,  # 修改：直接使用future_timesteps=6
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        lr=lr
+        ^^^^^
+    )
+    ^
+  File "/gpfs/home/E23301254/sevircast/scripts/train_genforecast.py", line 64, in setup_model
+    (ldm, trainer) = training.setup_genforecast_training(
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model, autoencoder_obs, context_encoder=analysis_net,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        model_dir=model_dir, lr=lr
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/gpfs/home/E23301254/sevircast/ldcast/models/genforecast/training.py", line 31, in setup_genforecast_training
+    trainer = pl.Trainer(
+        accelerator=accelerator,
+    ...<4 lines>...
+        #precision=16
+    )
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/utilities/argparse.py", line 70, in insert_env_defaults
+    return fn(self, **kwargs)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 404, in __init__
+    self._accelerator_connector = _AcceleratorConnector(
+                                  ~~~~~~~~~~~~~~~~~~~~~^
+        devices=devices,
+        ^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+        plugins=plugins,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/connectors/accelerator_connector.py", line 131, in __init__
+    self._check_config_and_set_final_flags(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        strategy=strategy,
+        ^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        sync_batchnorm=sync_batchnorm,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/pytorch_lightning/trainer/connectors/accelerator_connector.py", line 194, in _check_config_and_set_final_flags
+    raise ValueError(
+    ...<4 lines>...
+    )
+ValueError: You selected an invalid strategy name: `strategy=None`. It must be either a string or an instance of `pytorch_lightning.strategies.Strategy`. Example choices: auto, ddp, ddp_spawn, deepspeed, ... Find a complete list of options in our documentation at https://lightning.ai
+date: invalid date ‘2025-08-29 14:48:39 - 2025-08-29 14:47:38’

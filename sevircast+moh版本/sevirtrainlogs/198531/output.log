@@ -1,0 +1,70 @@
+Job started at: 2026-02-09 14:42:04
+Job ID: 198531
+Job Name: my_job
+Logs are being saved to: /gpfs/home/E23301254/sevircast/sevirtrainlogs/198531
+Loading data for 6-frame prediction...
+Setting up data for 6-frame prediction task:
+  Task: Use 6 historical frames to predict 6 future frames
+  Each 24-frame sample -> 2 samples of 12 frames
+  Each 12-frame sample: 6 input + 6 output frames
+Original data shape: (20393, 24, 128, 128)
+Original sample split:
+  Train: 16314 samples
+  Validation: 2039 samples
+  Test: 2040 samples
+After conversion to 12-frame samples:
+  Train: 32628 samples
+  Validation: 4078 samples
+  Test: 4080 samples
+Dataset info:
+  Original 24-frame samples: 16314
+  Each 24-frame sample -> 2 samples of 12 frames
+  Total 12-frame samples: 32628
+  Each 12-frame sample: 6 input + 6 output frames
+Dataset info:
+  Original 24-frame samples: 2039
+  Each 24-frame sample -> 2 samples of 12 frames
+  Total 12-frame samples: 4078
+  Each 12-frame sample: 6 input + 6 output frames
+Dataset info:
+  Original 24-frame samples: 2040
+  Each 24-frame sample -> 2 samples of 12 frames
+  Total 12-frame samples: 4080
+  Each 12-frame sample: 6 input + 6 output frames
+Setting up model for 6-frame prediction...
+使用小波变换历史编码器: db4
+使用增强的正弦余弦时间位置编码
+小波增强模型初始化完成，参数量: 918.72M
+小波增强ST_DiT配置: 输入=32x32x6
+历史帧=12, 未来帧=12
+隐藏维度=640, 头数=8, 层深度=[2, 3, 4, 3, 2]
+小波类型=db4, 小波历史编码=开启
+集成了深度小波历史信息融合机制
+参数量: 918.72M
+Starting training for 6-frame prediction task...
+Task: Use 6 historical frames to predict 6 future frames
+Original data shape: (20393, 24, 128, 128)
+Original sample split:
+  Train: 16314 samples
+  Validation: 2039 samples
+  Test: 2040 samples
+After conversion to 12-frame samples:
+  Train: 32628 samples
+  Validation: 4078 samples
+  Test: 4080 samples
+Dataset info:
+  Original 24-frame samples: 16314
+  Each 24-frame sample -> 2 samples of 12 frames
+  Total 12-frame samples: 32628
+  Each 12-frame sample: 6 input + 6 output frames
+Dataset info:
+  Original 24-frame samples: 2039
+  Each 24-frame sample -> 2 samples of 12 frames
+  Total 12-frame samples: 4078
+  Each 12-frame sample: 6 input + 6 output frames
+Dataset info:
+  Original 24-frame samples: 2040
+  Each 24-frame sample -> 2 samples of 12 frames
+  Total 12-frame samples: 4080
+  Each 12-frame sample: 6 input + 6 output frames
+Sanity Checking: 0it [00:00, ?it/s]Sanity Checking:   0%|          | 0/2 [00:00<?, ?it/s]Sanity Checking DataLoader 0:   0%|          | 0/2 [00:00<?, ?it/s]                                                                   Job ended at: 2026-02-09 14:44:59

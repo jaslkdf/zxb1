@@ -1,0 +1,8 @@
+LICENSE
+README.md
+setup.py
+ldcast.egg-info/PKG-INFO
+ldcast.egg-info/SOURCES.txt
+ldcast.egg-info/dependency_links.txt
+ldcast.egg-info/requires.txt
+ldcast.egg-info/top_level.txt

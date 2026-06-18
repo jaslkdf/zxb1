@@ -1,0 +1,73 @@
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/sevircast/scripts/vaekeshihua.py", line 558, in <module>
+    Fire(main)
+    ~~~~^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ~~~~~~~~~~~~~~~~~~~^
+        component,
+        ^^^^^^^^^^
+    ...<2 lines>...
+        treatment='class' if is_class else 'routine',
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        target=component.__name__)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+  File "/gpfs/home/E23301254/sevircast/scripts/vaekeshihua.py", line 547, in main
+    run_6frame_reconstruction_analysis(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model_path=model_path,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        sample_indices=sample_indices
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/gpfs/home/E23301254/sevircast/scripts/vaekeshihua.py", line 460, in run_6frame_reconstruction_analysis
+    create_6frame_temporal_profile(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        orig_6, recon_6, sample_info=sample_info,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        save_path=os.path.join(sample_output_dir, "temporal_profile.png")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/gpfs/home/E23301254/sevircast/scripts/vaekeshihua.py", line 324, in create_6frame_temporal_profile
+    plt.savefig(save_path, dpi=300, bbox_inches='tight')
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/matplotlib/pyplot.py", line 1251, in savefig
+    res = fig.savefig(*args, **kwargs)  # type: ignore[func-returns-value]
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/matplotlib/figure.py", line 3490, in savefig
+    self.canvas.print_figure(fname, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/matplotlib/backend_bases.py", line 2186, in print_figure
+    result = print_method(
+        filename,
+    ...<3 lines>...
+        bbox_inches_restore=_bbox_inches_restore,
+        **kwargs)
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/matplotlib/backend_bases.py", line 2042, in <lambda>
+    print_method = functools.wraps(meth)(lambda *args, **kwargs: meth(
+                                                                 ~~~~^
+        *args, **{k: v for k, v in kwargs.items() if k not in skip}))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/matplotlib/backends/backend_agg.py", line 481, in print_png
+    self._print_pil(filename_or_obj, "png", pil_kwargs, metadata)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/matplotlib/backends/backend_agg.py", line 430, in _print_pil
+    mpl.image.imsave(
+    ~~~~~~~~~~~~~~~~^
+        filename_or_obj, self.buffer_rgba(), format=fmt, origin="upper",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        dpi=self.figure.dpi, metadata=metadata, pil_kwargs=pil_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/matplotlib/image.py", line 1657, in imsave
+    image.save(fname, **pil_kwargs)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home/E23301254/anaconda3/envs/sevircast/lib/python3.13/site-packages/PIL/Image.py", line 2583, in save
+    fp = builtins.open(filename, "w+b")
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/home/E23301254/sevircast/6frame_reconstruction_results/sample_11075_split_0/temporal_profile.png'
+date: invalid date ‘2025-08-29 14:23:15 - 2025-08-29 14:22:58’

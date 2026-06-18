@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/gpfs/home/E23301254/sevircast/scripts/train_genforecast.py", line 8, in <module>
+    from train_nowcaster2 import setup_data
+  File "/gpfs/home/E23301254/sevircast/scripts/train_nowcaster2.py", line 10, in <module>
+    from sklearn.model_selection import train_test_split
+ModuleNotFoundError: No module named 'sklearn'
+date: invalid date ‘2025-08-29 14:45:40 - 2025-08-29 14:45:35’

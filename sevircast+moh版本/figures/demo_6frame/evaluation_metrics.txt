@@ -1,0 +1,17 @@
+=== 6-Frame Forecast Evaluation Metrics ===
+Data Range: [0, 80] dBZ
+Historical Frames: 6
+Forecast Frames: 6
+
+RMSE: 9.7770 dBZ
+MAE: 5.0945 dBZ
+Bias: -1.7127 dBZ
+Correlation: 0.7744
+
+=== Time-step Metrics ===
+Step  1: RMSE=7.000, MAE=3.631, Corr=0.891
+Step  2: RMSE=8.552, MAE=4.494, Corr=0.833
+Step  3: RMSE=9.975, MAE=5.306, Corr=0.764
+Step  4: RMSE=10.495, MAE=5.551, Corr=0.730
+Step  5: RMSE=10.835, MAE=5.653, Corr=0.716
+Step  6: RMSE=11.151, MAE=5.932, Corr=0.699

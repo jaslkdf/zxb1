@@ -1,0 +1,4 @@
+kl_weight: 0.01
+encoded_channels: 256
+hidden_width: 256
+learning_rate: 0.0001
